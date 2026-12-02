@@ -6,7 +6,7 @@
     "start_date": "2026-09-09",
     "end_date": "2026-12-01"
   },
-  "generated_at": "2026-11-30T19:13:32Z",
+  "generated_at": "2026-12-02T02:30:02Z",
   "championships": [
     {
       "name": "2026 Season 3 - 13th Week - Street Stock Challenge",
@@ -29021,7 +29021,7 @@
           "duration_minutes": null
         }
       ],
-      "logo_url": "logos/championships/nascar-tour-modified-series.png"
+      "logo_url": "logos/championships/nascar-tour-modified-series-fixed.png"
     },
     {
       "name": "Street Stock Series by Next Level Racing",
