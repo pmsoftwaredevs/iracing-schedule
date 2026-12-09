@@ -6,7 +6,7 @@
     "start_date": "2026-12-08",
     "end_date": "2027-03-01"
   },
-  "generated_at": "2026-12-08T18:26:42Z",
+  "generated_at": "2026-12-09T20:58:49Z",
   "championships": [
     {
       "name": "2026 Season 4 - 13th Week - Street Stock Challenge",
@@ -7151,56 +7151,56 @@
         "22:00",
         "23:00"
       ],
-      "typical_session_duration_minutes": 30,
+      "typical_session_duration_minutes": 20,
       "weeks": [
         {
           "week_number": 1,
           "track_name": "Circuit Paul Ricard - Grand Prix",
           "date_start": "2026-12-08",
           "date_end": "2026-12-14",
-          "duration_minutes": 30
+          "duration_minutes": 20
         },
         {
           "week_number": 2,
           "track_name": "Circuit de Spa-Francorchamps - Grand Prix Pits",
           "date_start": "2026-12-09",
           "date_end": "2026-12-15",
-          "duration_minutes": 30
+          "duration_minutes": 20
         },
         {
           "week_number": 3,
           "track_name": "Circuit Paul Ricard - Grand Prix",
           "date_start": "2026-12-10",
           "date_end": "2026-12-16",
-          "duration_minutes": 30
+          "duration_minutes": 20
         },
         {
           "week_number": 4,
           "track_name": "Circuit des 24 Heures du Mans - 24 Heures du",
           "date_start": "2026-12-11",
           "date_end": "2026-12-17",
-          "duration_minutes": 30
+          "duration_minutes": 20
         },
         {
           "week_number": 5,
           "track_name": "Road Atlanta - Full Course",
           "date_start": "2026-12-12",
           "date_end": "2026-12-18",
-          "duration_minutes": 30
+          "duration_minutes": 20
         },
         {
           "week_number": 6,
           "track_name": "Circuit Paul Ricard - Grand Prix",
           "date_start": "2026-12-13",
           "date_end": "2026-12-19",
-          "duration_minutes": 30
+          "duration_minutes": 20
         },
         {
           "week_number": 7,
           "track_name": "Watkins Glen International - Boot",
           "date_start": "2026-12-14",
           "date_end": "2026-12-20",
-          "duration_minutes": 30
+          "duration_minutes": 20
         }
       ],
       "logo_url": "logos/championships/13th-week-gt3-challenge-fixed.png"
