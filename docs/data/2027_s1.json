@@ -6,7 +6,7 @@
     "start_date": "2026-12-08",
     "end_date": "2027-03-01"
   },
-  "generated_at": "2026-12-09T20:58:49Z",
+  "generated_at": "2026-12-11T23:30:50Z",
   "championships": [
     {
       "name": "2026 Season 4 - 13th Week - Street Stock Challenge",
@@ -11457,7 +11457,7 @@
         },
         {
           "week_number": 4,
-          "track_name": "Oswego Speedway - Oval",
+          "track_name": "Oswego Speedway - Dirt",
           "date_start": "2026-12-11",
           "date_end": "2026-12-17",
           "duration_minutes": null
